@@ -7,9 +7,9 @@
     "status": "up",
     "uptime": "70.37%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "85.94%",
-    "uptimeMonth": "21.88%",
-    "uptimeYear": "1.71%",
+    "uptimeWeek": "86.53%",
+    "uptimeMonth": "22.02%",
+    "uptimeYear": "1.72%",
     "time": 675,
     "timeDay": 976,
     "timeWeek": 1004,
@@ -384,10 +384,10 @@
     "slug": "garage-union",
     "status": "down",
     "uptime": "99.04%",
-    "uptimeDay": "98.93%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "97.61%",
+    "uptimeDay": "94.80%",
+    "uptimeWeek": "99.26%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "97.60%",
     "time": 1770,
     "timeDay": 1924,
     "timeWeek": 2121,
@@ -461,7 +461,7 @@
       "2026-09-06": 169,
       "2026-10-05": 24,
       "2026-10-04": 118,
-      "2026-12-16": 15
+      "2026-12-16": 75
     }
   },
   {
@@ -473,7 +473,7 @@
     "uptime": "99.26%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "90.46%",
-    "uptimeMonth": "96.83%",
+    "uptimeMonth": "96.96%",
     "uptimeYear": "97.52%",
     "time": 2065,
     "timeDay": 2174,
@@ -564,10 +564,10 @@
     "slug": "pascal-heritier",
     "status": "down",
     "uptime": "78.38%",
-    "uptimeDay": "99.26%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "29.21%",
+    "uptimeDay": "95.13%",
+    "uptimeWeek": "99.30%",
+    "uptimeMonth": "99.84%",
+    "uptimeYear": "29.20%",
     "time": 1054,
     "timeDay": 1558,
     "timeWeek": 1678,
@@ -846,7 +846,7 @@
       "2026-02-20": 1440,
       "2026-02-19": 1440,
       "2026-02-18": 513,
-      "2026-12-16": 11
+      "2026-12-16": 70
     }
   },
   {
@@ -855,11 +855,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/rrjantes.ch.ico",
     "slug": "rr-jantes",
     "status": "down",
-    "uptime": "98.01%",
-    "uptimeDay": "99.60%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "93.67%",
+    "uptime": "98.00%",
+    "uptimeDay": "95.47%",
+    "uptimeWeek": "99.35%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "93.66%",
     "time": 1167,
     "timeDay": 921,
     "timeWeek": 1183,
@@ -939,7 +939,7 @@
       "2026-09-06": 160,
       "2026-10-05": 24,
       "2026-10-04": 108,
-      "2026-12-16": 6
+      "2026-12-16": 65
     }
   },
   {
@@ -949,10 +949,10 @@
     "slug": "af-conseils",
     "status": "down",
     "uptime": "98.84%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "97.68%",
+    "uptimeDay": "95.81%",
+    "uptimeWeek": "99.40%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "97.66%",
     "time": 1410,
     "timeDay": 1948,
     "timeWeek": 1905,
@@ -1024,7 +1024,7 @@
       "2026-09-06": 155,
       "2026-10-05": 24,
       "2026-10-04": 103,
-      "2026-12-16": 1
+      "2026-12-16": 60
     }
   },
   {
@@ -1082,7 +1082,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "65.51%",
+    "uptimeYear": "65.50%",
     "time": 684,
     "timeDay": 0,
     "timeWeek": 0,
@@ -1090,7 +1090,7 @@
     "timeYear": 676,
     "dailyMinutesDown": {
       "2026-03-11": 25,
-      "2026-12-16": 622,
+      "2026-12-16": 681,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1225,7 +1225,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/s3.stevenroh.ch.ico",
     "slug": "s3",
     "status": "down",
-    "uptime": "51.86%",
+    "uptime": "51.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1236,7 +1236,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 622,
+      "2026-12-16": 681,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1609,7 +1609,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/h.stevenroh.ch.ico",
     "slug": "h",
     "status": "up",
-    "uptime": "97.87%",
+    "uptime": "97.88%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
